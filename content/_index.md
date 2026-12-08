@@ -38,8 +38,8 @@ Calendrier à titre informatif et sujet à modifications.
 | #8' | **Semaine de travail autonome / portes ouvertes** |
 | #9 | CHAPITRE 10 : GIT, BRANCHES, INTÉGRATION ET RÉPARATION |
 | #10 | CHAPITRE 11 : GIT, SOUS LE CAPOT ET WORKTREES |
-| #11 | CHAPITRE 12 : Dev. Agentique 1 (?) |
-| #12 | CHAPITRE 13 : Dev. Agentique 2 (?) |
+| #11 | CHAPITRE 12 : MÉTHODOLOGIES DE DÉVELOPPEMENT (PARTIE 1) |
+| #12 | CHAPITRE 12 : MÉTHODOLOGIES DE DÉVELOPPEMENT (PARTIE 2) |
 |     | Vacances |
 |     | Vacances |
 | #13 | **CP** |

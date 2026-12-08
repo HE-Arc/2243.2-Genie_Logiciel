@@ -1,0 +1,29 @@
+@startuml
+skin rose
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+actor "Client" as C
+participant "Analyse" as AN
+participant "Conception" as DE
+participant "Implémentation" as IM
+participant "Test\n&\nIntégration" as IT
+participant "Maintenance" as MA
+
+C -> AN : Cahier des charges
+AN -> IT : Plan des tests de validation
+AN -> DE : Spécifications détaillées
+DE -> IT : Plan des tests d'intégration
+DE -> IM : Diagrammes de classes, etc.
+IM -> IT : Code et tests unitaires
+IT -> MA : Déploiement
+
+note over C, MA : 1er retours client après des mois, voire des années, de développement
+
+alt Échec des tests unitaires
+  IT --> IM : Retour au code
+else Échec des tests d'intégration
+  IT --> DE : Retour à la conception
+else Échec des tests de validation
+  IT --> AN : Retour à l'analyse
+end
+@enduml

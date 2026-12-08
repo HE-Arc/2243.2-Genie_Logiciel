@@ -1,0 +1,36 @@
+@startuml
+skin rose
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+actor "Client" as C
+participant "Analyse" as AN
+participant "Conception" as DE
+participant "Implémentation" as IM
+participant "Test\n&\nIntégration" as IT
+participant "Maintenance" as MA
+
+C -> AN : Cahier des charges
+loop Pour chaque fonctionnalité
+  AN -> DE : Spécifications détaillées (EARS)
+  AN -> IT : Scénarios d'acceptation (Gherkin)
+  DE -> IM : Diagrammes de classes, etc.
+  note over AN, DE : Humain : vérifie et valide spécifications et conception
+  IM -> IT : Code (depuis un git worktree)
+  note over IM : Agent code
+  note over IT : Agent tests\nAgent qualité (mesure)\nAgent revue et gestion
+
+  alt Échec des tests unitaires
+    IT --> IM : Retour au code
+  else Échec des tests d'intégration
+    IT --> DE : Retour à la conception
+  else Échec des tests de validation
+    IT --> AN : Retour à l'analyse
+  end
+
+  note over IM, IT : Humain : vérifie et valide le code avant le merge
+  IT -> MA : Déploiement
+  MA --> C : Fonctionnalité livrée
+end
+
+note over C, MA : 1er retours client dès la première fonctionnalité
+@enduml

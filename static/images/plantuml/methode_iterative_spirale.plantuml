@@ -1,0 +1,16 @@
+@startuml
+skin rose
+skinparam defaultFontName Arial
+skinparam defaultFontSize 20
+start
+repeat
+  :Détermination des objectifs;
+  :Analyse des risques;
+  :Prototypage;
+  :Conception;
+  :Développement;
+  :Validation;
+  :Planification;
+repeat while (Nouveau tour de spirale ?) is (oui) not (non)
+stop
+@enduml

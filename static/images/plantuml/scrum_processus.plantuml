@@ -1,0 +1,21 @@
+@startuml
+skin rose
+skinparam defaultFontName Arial
+skinparam defaultFontSize 20
+start
+:Product Backlog;
+note right : Product Owner
+:Sprint Planning Meeting;
+note right : équipe Scrum
+:Sprint Backlog;
+partition "Sprint : 1 à 4 semaines" {
+  repeat
+    :Daily Scrum;
+    note right : ScrumMaster
+  repeat while (Fin du sprint ?) is (non : 24 h plus tard) not (oui)
+}
+:Sprint Review + Sprint Retrospective;
+note right : équipe Scrum
+:Finished Work;
+stop
+@enduml
