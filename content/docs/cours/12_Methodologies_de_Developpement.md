@@ -17,6 +17,12 @@ weight: 20
 
 [Version imprimable (faire CTRL+P)](https://he-arc.github.io/2243.2-Genie_Logiciel-SLIDES/12_Methodologies_de_developpement_partie2.html?print-pdf)
 
+## Atelier : de la spec au code avec un agent
+
+[Télécharger l'atelier (2243.2_Atelier_Parking.zip)](https://he-arc.github.io/2243.2-Genie_Logiciel/atelier/2243.2_Atelier_Parking.zip)
+
+Section 12.13 des slides, partie 2. Prérequis : CMake, Ninja, un compilateur C++17, Python 3.8 ou plus, et un modèle (Claude Code, Ollama ou une API compatible OpenAI). Le mode d'emploi est dans le `README.md` de l'archive.
+
 ## Méthodologies de développement
 
 ### Waterfall (cascade)
